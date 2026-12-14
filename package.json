@@ -20,18 +20,24 @@
   },
   "devDependencies": {
     "c8": "^12.0.0",
-    "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-jsdoc": "^65.4.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jsdoc": "^65.8.2",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-regexp": "^3.3.2",
-    "eslint-plugin-unicorn": "^79.0.0",
-    "globals": "^17.13.0",
+    "eslint-plugin-regexp": "^3.3.3",
+    "eslint-plugin-unicorn": "^81.0.2",
+    "glob": "^15.0.3",
+    "globals": "^17.15.0",
+    "minimatch": "^11.0.13",
     "mocha": "^12.0.3",
-    "neostandard": "^0.14.1",
-    "prettier": "^3.9.10",
+    "neostandard": "^0.14.2",
+    "prettier": "^3.10.3",
     "prettier-plugin-brace-style": "^0.10.4",
     "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "glob": "$glob",
+    "minimatch": "$minimatch"
   },
   "scripts": {
     "build": "npm run tsc && npm run lint && npm run test",
